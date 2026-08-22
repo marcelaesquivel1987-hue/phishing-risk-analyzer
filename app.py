@@ -14,7 +14,7 @@ import numpy as np
 
 # 1. Configuración de la página
 st.set_page_config(
-    page_title="Phishing Risk Analyzer | Fraud Intelligence", 
+    page_title="Phishing Risk Analyzer Por Angela Esquivel | Fraud Intelligence", 
     page_icon="🛡️", 
     layout="centered"
 )
