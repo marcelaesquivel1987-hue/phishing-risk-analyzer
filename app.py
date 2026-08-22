@@ -1,10 +1,3 @@
-# ==============================================================================
-# PROYECTO: Phishing Risk Analyzer
-# AUTORA: Angela Marcela Esquivel Garcia | Fraud & Risk Specialist
-#linkedin: https://www.linkedin.com/in/angela-esquivel/
-# LICENCIA: MIT License (2026)
-# ==============================================================================
-
 import streamlit as st
 import re
 from PIL import Image
