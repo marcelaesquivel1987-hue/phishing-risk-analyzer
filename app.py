@@ -14,7 +14,7 @@ import numpy as np
 
 # 1. Configuración de la página
 st.set_page_config(
-    page_title="Phishing Risk Analyzer Por Angela Esquivel | Fraud Intelligence", 
+    page_title="Phishing Risk Analyzer | Fraud Intelligence", 
     page_icon="🛡️", 
     layout="centered"
 )
@@ -64,7 +64,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # 3. Encabezado principal
-st.markdown('<div class="main-header">🛡️ Phishing Risk Analyzer</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-header">🛡️ Phishing Risk Analyzer Por Angela Esquivel </div>', unsafe_allow_html=True)
 st.markdown('<div class="sub-header">Motor de Evaluación Heurística Multilingüe & Inteligencia de Fraude Digital</div>', unsafe_allow_html=True)
 
 # 4. Carga optimizada del motor OCR (Multilingüe: Español e Inglés)
