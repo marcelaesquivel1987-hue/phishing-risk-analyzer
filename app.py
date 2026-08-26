@@ -38,7 +38,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Encabezado principal
-st.markdown('<div class="main-header">🛡️ Phishing Risk Analyzer</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-header">🛡️ Phishing Risk Analyzer Por Angela Esquivel </div>', unsafe_allow_html=True)
 st.markdown('<div class="sub-header">Motor de Evaluación Heurística Multilingüe & Inteligencia de Fraude Digital</div>', unsafe_allow_html=True)
 
 @st.cache_resource
